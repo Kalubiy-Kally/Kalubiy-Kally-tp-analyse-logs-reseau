@@ -1,0 +1,11 @@
+=== Rapport d'analyse des logs ===
+Total connexions: 84
+Succes: 59
+Echec: 25
+Port le plus utilisé: 22
+Top 3 ports: 22, 21, 80
+
+IPs suspectes :
+IP suspecte: 192.168.1.10 sur port 22
+IP suspecte: 192.168.1.20 sur port 21
+IP suspecte: 192.168.1.40 sur port 22
